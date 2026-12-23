@@ -2,13 +2,39 @@
 Changelog for package examples_rclpy_minimal_subscriber
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-0.20.7 (2026-10-23)
+0.23.0 (2026-12-23)
 -------------------
 
-0.20.6 (2025-10-17)
+0.22.1 (2026-10-23)
 -------------------
-* Fix setuptools deprecations (`#421 <https://github.com/ros2/examples//issues/421>`_) (`#424 <https://github.com/ros2/examples//issues/424>`_)
-* Contributors: mergify[bot]
+* Remove old-school minimal subscriber example (`#466 <https://github.com/ros2/examples/issues/466>`_)
+* Use the SPDX identifier Apache-2.0 in license declarations (`#456 <https://github.com/ros2/examples/issues/456>`_)
+* Contributors: Koksal Berkay Denktas, Michael Carroll
+
+0.22.0 (2026-05-07)
+-------------------
+
+0.21.5 (2026-03-24)
+-------------------
+* flake8 fixes (`#445 <https://github.com/ros2/examples/issues/445>`_)
+* Contributors: Michael Carlstrom
+
+0.21.4 (2026-01-13)
+-------------------
+
+0.21.3 (2025-10-17)
+-------------------
+
+0.21.2 (2025-07-29)
+-------------------
+* Fix setuptools deprecations (`#421 <https://github.com/ros2/examples/issues/421>`_)
+* Contributors: mosfet80
+
+0.21.1 (2025-07-01)
+-------------------
+
+0.21.0 (2025-04-28)
+-------------------
 
 0.20.5 (2025-04-28)
 -------------------
