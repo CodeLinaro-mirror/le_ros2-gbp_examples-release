@@ -1,4 +1,5 @@
-ROS 2 examples
-==============
+# Deferred service response
 
-To see some of these examples in use, visit the [ROS 2 Tutorials page](https://docs.ros.org/en/rolling/Tutorials.html).
+This package demonstrates how a service can defer sending its response. The
+server waits 5 seconds after receiving an `AddTwoInts` request, then sends the
+response using the service handle and request header passed to its callback.
